@@ -1,1 +1,2 @@
 Hello Git
+Added from patch-1
